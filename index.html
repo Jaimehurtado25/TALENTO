@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Programa de bootcamps tecnológicos - Formación gratuita en habilidades digitales">
+    <title>Talento Tech Oriente - Bootcamps Tecnológicos</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- AOS Library para animaciones -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navegación -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <img src="https://res.cloudinary.com/dil3rjo71/image/upload/v1762810999/LOGO-TALENTO-ORIENTE-COLOR-SOMBRA_l0ohsg.png" alt="Talento Tech Oriente Logo">
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#inicio" class="nav__link">Inicio</a></li>
+                    <li class="nav__item"><a href="#bootcamps" class="nav__link">Bootcamps</a></li>
+                    <li class="nav__item"><a href="#modalidades" class="nav__link">Modalidades</a></li>
+                    <li class="nav__item"><a href="#beneficios" class="nav__link">Beneficios</a></li>
+                    <li class="nav__item"><a href="#proceso" class="nav__link">Proceso</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link">Preguntas Frecuentes</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <a href="#inscripcion" class="btn btn-primary">Inscripción</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero__container container">
+            <div class="hero__content" data-aos="fade-up">
+                <h1 class="hero__title">¡Bienvenido/a a Talento Tech Oriente, tu puerta de entrada al futuro digital!</h1>
+                <p class="hero__description">
+                    Formación en habilidades digitales de vanguardia como Programación, Inteligencia Artificial, 
+                    Ciberseguridad y más. Impulsa tu carrera profesional con educación gratuita y certificada.
+                </p>
+                <a href="#inscripcion" class="btn btn-hero">¡Inscríbete aquí!</a>
+            </div>
+            <div class="hero__image" data-aos="fade-left">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+        </div>
+        <div class="hero__wave">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,122.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Bootcamps Section -->
+    <section class="bootcamps section" id="bootcamps">
+        <div class="container">
+            <h2 class="section__title" data-aos="fade-up">¿Qué ofrece Talento Tech Oriente?</h2>
+            <p class="section__subtitle" data-aos="fade-up">Descubre nuestros bootcamps especializados</p>
+            
+            <div class="bootcamps__grid">
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Programación</h3>
+                    <p class="bootcamp__description">
+                        Aprende desarrollo web full-stack, desde HTML/CSS hasta frameworks modernos como React y Node.js.
+                    </p>
+                </div>
+
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Inteligencia Artificial</h3>
+                    <p class="bootcamp__description">
+                        Domina machine learning, deep learning y las últimas tecnologías en IA para transformar industrias.
+                    </p>
+                </div>
+
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Análisis de Datos</h3>
+                    <p class="bootcamp__description">
+                        Conviértete en experto en análisis de datos, visualización y toma de decisiones basadas en información.
+                    </p>
+                </div>
+
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Blockchain</h3>
+                    <p class="bootcamp__description">
+                        Explora la tecnología blockchain, contratos inteligentes y el futuro de las transacciones digitales.
+                    </p>
+                </div>
+
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Arquitectura en la Nube</h3>
+                    <p class="bootcamp__description">
+                        Diseña y gestiona infraestructuras cloud con AWS, Azure y Google Cloud Platform.
+                    </p>
+                </div>
+
+                <div class="bootcamp__card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="bootcamp__icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="bootcamp__title">Ciberseguridad</h3>
+                    <p class="bootcamp__description">
+                        Protege sistemas y datos con técnicas avanzadas de seguridad informática y ethical hacking.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modalidades Section -->
+    <section class="modalidades section" id="modalidades">
+        <div class="container">
+            <h2 class="section__title" data-aos="fade-up">Modalidades de Estudio</h2>
+            <p class="section__subtitle" data-aos="fade-up">Elige la modalidad que mejor se adapte a ti</p>
+            
+            <div class="modalidades__grid">
+                <div class="modalidad__card" data-aos="fade-right">
+                    <div class="modalidad__icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="modalidad__title">Virtual Sincrónico</h3>
+                    <p class="modalidad__description">
+                        Clases en vivo con instructores expertos desde la comodidad de tu hogar. 
+                        Interactúa en tiempo real, participa en proyectos colaborativos y accede a 
+                        grabaciones de las sesiones.
+                    </p>
+                    <ul class="modalidad__features">
+                        <li><i class="fas fa-check"></i> Clases en vivo</li>
+                        <li><i class="fas fa-check"></i> Interacción directa</li>
+                        <li><i class="fas fa-check"></i> Horarios flexibles</li>
+                    </ul>
+                </div>
+
+                <div class="modalidad__card" data-aos="fade-left">
+                    <div class="modalidad__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="modalidad__title">Presencial</h3>
+                    <p class="modalidad__description">
+                        Aprende en nuestras instalaciones con acceso a laboratorios equipados, 
+                        networking cara a cara y experiencia inmersiva. Ideal para quienes prefieren 
+                        el aprendizaje tradicional.
+                    </p>
+                    <ul class="modalidad__features">
+                        <li><i class="fas fa-check"></i> Laboratorios equipados</li>
+                        <li><i class="fas fa-check"></i> Networking presencial</li>
+                        <li><i class="fas fa-check"></i> Mentorías directas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section class="beneficios section" id="beneficios">
+        <div class="container">
+            <h2 class="section__title" data-aos="fade-up">Beneficios del Programa</h2>
+            <p class="section__subtitle" data-aos="fade-up">Todo lo que obtienes al unirte</p>
+            
+            <div class="beneficios__grid">
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="100">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="beneficio__title">100% Gratuito</h3>
+                    <p class="beneficio__description">Formación de calidad sin costo alguno</p>
+                </div>
+
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="200">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="beneficio__title">Certificado</h3>
+                    <p class="beneficio__description">Certificación oficial al completar el programa</p>
+                </div>
+
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="beneficio__title">Networking</h3>
+                    <p class="beneficio__description">Conecta con profesionales y empresas del sector</p>
+                </div>
+
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="100">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="beneficio__title">Instructores Expertos</h3>
+                    <p class="beneficio__description">Aprende de profesionales con experiencia real</p>
+                </div>
+
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="200">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="beneficio__title">Proyectos Reales</h3>
+                    <p class="beneficio__description">Construye un portafolio con casos prácticos</p>
+                </div>
+
+                <div class="beneficio__item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="beneficio__icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="beneficio__title">Empleabilidad</h3>
+                    <p class="beneficio__description">Apoyo en tu inserción laboral</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section class="proceso section" id="proceso">
+        <div class="container">
+            <h2 class="section__title" data-aos="fade-up">Proceso de Aplicación</h2>
+            <p class="section__subtitle" data-aos="fade-up">Tres simples pasos para comenzar tu transformación digital</p>
+            
+            <div class="proceso__timeline">
+                <div class="proceso__step" data-aos="fade-right">
+                    <div class="proceso__number">1</div>
+                    <div class="proceso__content">
+                        <div class="proceso__icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3 class="proceso__title">Inscripción</h3>
+                        <p class="proceso__description">
+                            Haz clic en el botón "Inscríbete" y completa el formulario con tus datos personales 
+                            y el bootcamp de tu interés.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="proceso__step" data-aos="fade-right" data-aos-delay="200">
+                    <div class="proceso__number">2</div>
+                    <div class="proceso__content">
+                        <div class="proceso__icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3 class="proceso__title">Prueba de Diagnóstico</h3>
+                        <p class="proceso__description">
+                            Recibirás un correo electrónico con un enlace a una prueba de diagnóstico para 
+                            evaluar tu nivel y asignarte al grupo adecuado.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="proceso__step" data-aos="fade-right" data-aos-delay="400">
+                    <div class="proceso__number">3</div>
+                    <div class="proceso__content">
+                        <div class="proceso__icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="proceso__title">Matrícula Confirmada</h3>
+                        <p class="proceso__description">
+                            Una vez completada la prueba, tu matrícula será generada automáticamente y 
+                            recibirás toda la información para iniciar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <h2 class="section__title" data-aos="fade-up">Preguntas Frecuentes</h2>
+            <p class="section__subtitle" data-aos="fade-up">Resuelve tus dudas sobre el programa</p>
+            
+            <div class="faq__container">
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Qué es Talento Tech Oriente?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Es un programa de formación gratuita en habilidades digitales que busca impulsar el talento 
+                        tecnológico en la región. Ofrecemos bootcamps intensivos en las áreas más demandadas del sector tech.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Quién puede participar?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Cualquier persona mayor de 18 años con interés en desarrollar habilidades tecnológicas. 
+                        No se requiere experiencia previa en programación para la mayoría de nuestros bootcamps.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Cuáles son los requisitos?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Ser mayor de 18 años, tener disponibilidad de tiempo para dedicar al bootcamp (mínimo 15 horas 
+                        semanales), contar con computadora e internet estable, y aprobar la prueba de diagnóstico inicial.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Cuál es la duración de los bootcamps?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>La duración varía según el bootcamp, pero generalmente oscila entre 3 y 6 meses. 
+                        Cada programa tiene una carga horaria de 15 a 20 horas semanales.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Qué temáticas se cubren?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Ofrecemos bootcamps en Programación, Inteligencia Artificial, Análisis de Datos, Blockchain, 
+                        Arquitectura en la Nube y Ciberseguridad. Cada uno con contenido actualizado y orientado a la práctica.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Qué modalidades están disponibles?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Contamos con dos modalidades: Virtual Sincrónico (clases en vivo online) y Presencial 
+                        (en nuestras instalaciones). Ambas con la misma calidad de contenido y certificación.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Tiene algún costo?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>No, el programa es 100% gratuito. No hay costos de matrícula, mensualidad ni materiales. 
+                        Solo necesitas tu compromiso y dedicación.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Recibiré un certificado?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Sí, al completar exitosamente el bootcamp y cumplir con los requisitos de asistencia y 
+                        evaluación, recibirás un certificado oficial que avala tus nuevas habilidades.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿El programa ayuda con la empleabilidad?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Sí, ofrecemos apoyo en la construcción de tu portafolio, preparación para entrevistas, 
+                        y conexión con empresas aliadas que buscan talento tech.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Puedo tomar varios cursos al mismo tiempo?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Recomendamos enfocarse en un bootcamp a la vez debido a la intensidad y carga horaria. 
+                        Sin embargo, puedes inscribirte en otro bootcamp una vez finalices el primero.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" data-aos="fade-up">
+                    <div class="faq__question">
+                        <h3>¿Cuál es el porcentaje de asistencia requerido?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Se requiere un mínimo de 80% de asistencia a las sesiones sincrónicas y completar el 100% 
+                        de las actividades y proyectos asignados para obtener la certificación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inscripción Section -->
+    <section class="inscripcion section" id="inscripcion">
+        <div class="container">
+            <div class="inscripcion__content" data-aos="zoom-in">
+                <h2 class="inscripcion__title">¿Listo para transformar tu futuro?</h2>
+                <p class="inscripcion__description">
+                    Únete a miles de estudiantes que ya están construyendo su carrera en tecnología. 
+                    La inscripción es gratuita y el proceso es simple.
+                </p>
+                <a href="#" class="btn btn-inscripcion" id="btn-inscripcion">¡Inscríbete Ahora!</a>
+                <p class="inscripcion__note">* Al hacer clic serás redirigido al formulario de inscripción</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__section">
+                    <img src="https://res.cloudinary.com/dil3rjo71/image/upload/v1762810999/LOGO-TALENTO-ORIENTE-COLOR-SOMBRA_l0ohsg.png" alt="Logo" class="footer__logo">
+                    <p class="footer__description">
+                        Impulsando el talento tecnológico del futuro con formación gratuita y de calidad.
+                    </p>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Contacto</h3>
+                    <ul class="footer__list">
+                        <li><i class="fas fa-map-marker-alt"></i> Calle Principal #123, Ciudad</li>
+                        <li><i class="fas fa-phone"></i> +57 (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@talentotechoriente.com</li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Enlaces Rápidos</h3>
+                    <ul class="footer__list">
+                        <li><a href="#bootcamps">Bootcamps</a></li>
+                        <li><a href="#modalidades">Modalidades</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#faq">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Síguenos</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2025 Talento Tech Oriente. Todos los derechos reservados.</p>
+                <div class="footer__legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Tratamiento de Datos</a>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Vapi AI Voice Chatbot Widget -->
+    <vapi-widget
+        public-key="4901eccb-a205-4107-bc37-ed2d5fc3fc75"
+        assistant-id="0749383e-c600-4b7e-918b-6f4fce53405f"
+        mode="voice"
+        theme="dark"
+        base-bg-color="#000000"
+        accent-color="#14B8A6"
+        cta-button-color="#000000"
+        cta-button-text-color="#ffffff"
+        border-radius="large"
+        size="full"
+        position="bottom-right"
+        title="TALK WITH AI"
+        start-button-text="Start"
+        end-button-text="End Call"
+        chat-first-message="Hey, How can I help you today?"
+        chat-placeholder="Type your message..."
+        voice-show-transcript="true"
+        consent-required="true"
+        consent-title="Terms and conditions"
+        consent-content="By clicking "Agree," and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service."
+        consent-storage-key="vapi_widget_consent">
+    </vapi-widget>
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
